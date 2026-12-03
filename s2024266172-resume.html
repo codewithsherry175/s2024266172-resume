@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Sheraz | Personal Resume</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    /* Header Section (Top Screenshot) */
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 40px 36px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+
+    .student-badge {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #f8fafc;
+    }
+
+    .intro {
+      margin-top: 20px;
+      color: #e2e8f0;
+      font-size: 0.98rem;
+      max-width: 760px;
+    }
+
+    main {
+      padding: 36px;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 6px;
+      margin-bottom: 18px;
+      display: inline-block;
+    }
+
+    /* Education & Experience Cards */
+    .item-card {
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 14px;
+      background: #fcfdff;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .item-meta {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .item-sub {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    /* Skills Grid (Middle Screenshot) */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .skill-group {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: #ffffff;
+    }
+
+    .skill-group h3 {
+      font-size: 0.95rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Projects */
+    .project-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .project-card {
+      border-left: 4px solid var(--accent);
+      background: #f8fafc;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-card h3 {
+      font-size: 1.02rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .tech-stack {
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    /* Contact Footer (Bottom Screenshot) */
+    footer {
+      background: #f1f5f9;
+      border-top: 1px solid var(--border);
+      padding: 28px 36px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      background: #ffffff;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--primary);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .contact-item a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- TOP SECTION -->
+    <header>
+      <div class="header-top">
+        <div>
+          <h1>Muhammad Sheraz</h1>
+          <div class="subtitle">Computer Science Undergraduate &bull; Software &amp; Data Engineer</div>
+        </div>
+        <div class="student-badge">
+          Student ID: S2024266172 &bull; Sec V1
+        </div>
+      </div>
+      <p class="intro">
+        Dedicated BS Computer Science student at the University of Management and Technology (UMT), Lahore, with hands-on experience in backend development, cloud infrastructure (AWS), data engineering, and AI-driven web applications. Passionate about building scalable software solutions and deploying cloud-native services.
+      </p>
+    </header>
+
+    <main>
+      <!-- EDUCATION -->
+      <section id="education">
+        <h2>Education</h2>
+        <div class="item-card">
+          <div class="item-header">
+            <span class="item-title">Bachelor of Science in Computer Science (BSCS)</span>
+            <span class="item-meta">2024 &ndash; Present</span>
+          </div>
+          <div class="item-sub">University of Management and Technology (UMT), Lahore &bull; Student ID: S2024266172</div>
+          <p>Relevant Coursework: Cloud Computing, Operating Systems (Teaching Assistant), Database Systems, Software Engineering, Data Science, and Theory of Automata.</p>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="item-card">
+          <div class="item-header">
+            <span class="item-title">Software Engineer Contractor (Remote)</span>
+            <span class="item-meta">2026</span>
+          </div>
+          <div class="item-sub">Turing</div>
+          <p>Worked on Python and Docker-based AI agent infrastructure, evaluation workflows, and analytical reasoning benchmarks.</p>
+        </div>
+        <div class="item-card">
+          <div class="item-header">
+            <span class="item-title">Software &amp; Business Developer Intern</span>
+            <span class="item-meta">Apr 2026 &ndash; Jul 2026</span>
+          </div>
+          <div class="item-sub">Devsinc, Lahore</div>
+          <p>Contributed to full-stack software development workflows, requirement analysis, and client solution delivery.</p>
+        </div>
+        <div class="item-card">
+          <div class="item-header">
+            <span class="item-title">Teaching Assistant &mdash; Operating Systems</span>
+            <span class="item-meta">2026</span>
+          </div>
+          <div class="item-sub">University of Management and Technology (UMT), Lahore</div>
+          <p>Assisted students with Linux process management, shell scripting, and operating system lab assignments.</p>
+        </div>
+      </section>
+
+      <!-- MIDDLE SECTION: SKILLS -->
+      <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Programming &amp; Web</h3>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">C++</span>
+              <span class="tag">HTML5 &amp; CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+              <span class="tag">FastAPI</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Cloud &amp; DevOps</h3>
+            <div class="tags">
+              <span class="tag">AWS (EC2, S3, IAM)</span>
+              <span class="tag">Linux / Ubuntu</span>
+              <span class="tag">Apache2</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Git &amp; GitHub</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; AI</h3>
+            <div class="tags">
+              <span class="tag">SQL / MySQL / SQLite</span>
+              <span class="tag">Pandas &amp; Scikit-Learn</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Web Scraping</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <h2>Key Projects</h2>
+        <div class="project-list">
+          <div class="project-card">
+            <h3>DataPulse &mdash; Natural Language to SQL Engine</h3>
+            <div class="tech-stack">FastAPI &bull; LangChain &bull; OpenAI GPT-4o &bull; SQLite &bull; Streamlit</div>
+            <p>Built an AI-powered web application that converts plain-English user queries into executable SQL statements and interactive data visualizations.</p>
+          </div>
+          <div class="project-card">
+            <h3>Content-Based Movie Recommender System</h3>
+            <div class="tech-stack">Python &bull; NLP &bull; Cosine Similarity &bull; Streamlit &bull; TMDB API</div>
+            <p>Developed an end-to-end recommendation engine on the TMDB 5000 dataset using text stemming, Bag-of-Words vectorization, and live poster fetching.</p>
+          </div>
+          <div class="project-card">
+            <h3>Data Prism Full-Stack Web Application</h3>
+            <div class="tech-stack">FastAPI &bull; Uvicorn &bull; HTML5 &bull; CSS3 &bull; JavaScript</div>
+            <p>Engineered a responsive full-stack data management platform with RESTful API endpoints and a clean browser interface.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- BOTTOM SECTION: CONTACT -->
+    <footer id="contact">
+      <h2>Contact Details</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <strong>Student ID</strong>
+          <span>S2024266172 (UMT Lahore)</span>
+        </div>
+        <div class="contact-item">
+          <strong>Email</strong>
+          <a href="mailto:s2024266172@umt.edu.pk">s2024266172@umt.edu.pk</a>
+        </div>
+        <div class="contact-item">
+          <strong>GitHub</strong>
+          <a href="https://github.com/codewhitherry175" target="_blank">github.com/codewhitherry175</a>
+        </div>
+        <div class="contact-item">
+          <strong>Location</strong>
+          <span>Johar Town, Lahore, Pakistan</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
